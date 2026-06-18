@@ -1,0 +1,35 @@
+/* ===== 전역 기본 스타일 =====
+   저시력 사용자도 편하도록 글자를 크게, 대비를 높게 잡았습니다. */
+
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #1a1a2e;
+  --muted: #5a6072;
+  --primary: #2563eb;
+  --primary-press: #1d4ed8;
+  --border: #cbd2e0;
+  --error: #d92d20;
+  --ok: #027a48;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* 기본 글자 크기를 18px로 키워 가독성을 높입니다 */
+  font-size: 18px;
+  line-height: 1.6;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+/* 키보드로 이동할 때 어디에 포커스가 있는지 또렷하게 보이도록 */
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
